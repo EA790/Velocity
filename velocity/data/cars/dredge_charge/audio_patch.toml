@@ -1,0 +1,5 @@
+engine_layout = "V8"
+idle_rpm = 900
+redline_rpm = 6800
+turbo_spool = true
+nitro_bottles = 2

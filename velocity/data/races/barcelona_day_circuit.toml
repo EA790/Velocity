@@ -1,0 +1,16 @@
+id = "barcelona_day_circuit"
+name = "Barcelona Eixample & Ramblas Circuit"
+city = "barcelona"
+mode = "Circuit"
+time_of_day = "Day"
+laps = 2
+driver_count = 5
+barriers_enabled = true
+reward_cash = 30000
+checkpoint_nodes = [940, 944, 1120, 1116, 940]
+
+[[shortcuts]]
+from_node = 944
+to_node = 1120
+allowed_in_circuit = true
+name = "Gothic Quarter Narrow Cut"

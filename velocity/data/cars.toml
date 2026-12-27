@@ -1,0 +1,1185 @@
+# Velocity — Complete 73-Car Roster (18 Fictional Brands x 4 + Secret Fio 128 "Il Topo")
+# All brand and model names are legal-safe; real-world inspirations appear in comments only.
+
+# real_dna: Supra A80 analog
+[[cars]]
+id = "kaizen_altus"
+brand = "Kaizen"
+model = "Altus"
+class = "JDM/Sports"
+drivetrain = "RWD"
+look = "Long hood, rounded coupe, big rear wing, inline-6 turbo"
+palette = { primary = "White", secondary = "Black", accent = "Orange" }
+mass_kg = 1280.0
+top_speed_kmh = 248.0
+accel = 74
+handling = 82
+drift = 85
+nitro_tier = "Dual"
+vertical_slice = true
+
+# real_dna: Celica GT-Four analog
+[[cars]]
+id = "kaizen_caelum"
+brand = "Kaizen"
+model = "Caelum"
+class = "JDM/Rally"
+drivetrain = "AWD"
+look = "Rounded headlights, hood scoop, rally stance"
+palette = { primary = "White", secondary = "Red", accent = "Black" }
+mass_kg = 1390.0
+top_speed_kmh = 258.0
+accel = 82
+handling = 84
+drift = 80
+nitro_tier = "Dual"
+
+# real_dna: 2000GT analog
+[[cars]]
+id = "kaizen_2000"
+brand = "Kaizen"
+model = "2000"
+class = "Classic JDM"
+drivetrain = "RWD"
+look = "Long hood, low roof, classic fastback"
+palette = { primary = "Dark Green", secondary = "White", accent = "Chrome" }
+mass_kg = 1120.0
+top_speed_kmh = 235.0
+accel = 70
+handling = 84
+drift = 88
+nitro_tier = "Dual"
+
+# real_dna: AE86 analog
+[[cars]]
+id = "kaizen_corvus"
+brand = "Kaizen"
+model = "Corvus"
+class = "JDM/Drift"
+drivetrain = "RWD"
+look = "Boxy hatchback, panda two-tone, pop-up headlights"
+palette = { primary = "White", secondary = "Black", accent = "Silver" }
+mass_kg = 1020.0
+top_speed_kmh = 226.0
+accel = 72
+handling = 86
+drift = 92
+nitro_tier = "Dual"
+
+# real_dna: WRX STI analog
+[[cars]]
+id = "suzaku_rx_spec"
+brand = "Suzaku"
+model = "R-X Spec"
+class = "JDM/Rally"
+drivetrain = "AWD"
+look = "Hood scoop, big rear wing, gold wheels, boxer rumble"
+palette = { primary = "Blue", secondary = "Gold", accent = "Black" }
+mass_kg = 1440.0
+top_speed_kmh = 264.0
+accel = 83
+handling = 87
+drift = 84
+nitro_tier = "Dual"
+
+# real_dna: BRZ analog
+[[cars]]
+id = "suzaku_bz"
+brand = "Suzaku"
+model = "B-Z"
+class = "JDM/Sports"
+drivetrain = "RWD"
+look = "Low coupe, balanced RWD chassis"
+palette = { primary = "White", secondary = "Blue", accent = "Black" }
+mass_kg = 1260.0
+top_speed_kmh = 246.0
+accel = 74
+handling = 88
+drift = 89
+nitro_tier = "Dual"
+
+# real_dna: Impreza analog
+[[cars]]
+id = "suzaku_veloce"
+brand = "Suzaku"
+model = "Veloce"
+class = "JDM/Rally"
+drivetrain = "AWD"
+look = "4-door sedan, hood scoop, gold wheels"
+palette = { primary = "Blue", secondary = "White", accent = "Gold" }
+mass_kg = 1390.0
+top_speed_kmh = 258.0
+accel = 80
+handling = 85
+drift = 82
+nitro_tier = "Dual"
+
+# real_dna: Forester STI analog
+[[cars]]
+id = "suzaku_forest"
+brand = "Suzaku"
+model = "Forest"
+class = "JDM/SUV"
+drivetrain = "AWD"
+look = "Tall wagon, lowered sport suspension"
+palette = { primary = "Dark Blue", secondary = "Silver", accent = "Gold" }
+mass_kg = 1620.0
+top_speed_kmh = 228.0
+accel = 68
+handling = 74
+drift = 65
+nitro_tier = "Dual"
+
+# real_dna: MX-5 analog
+[[cars]]
+id = "mazura_m5"
+brand = "Mazura"
+model = "M-5"
+class = "JDM/Roadster"
+drivetrain = "RWD"
+look = "Small roadster, round headlights, lightweight"
+palette = { primary = "Red", secondary = "Black", accent = "White" }
+mass_kg = 1050.0
+top_speed_kmh = 232.0
+accel = 71
+handling = 91
+drift = 86
+nitro_tier = "Dual"
+
+# real_dna: RX-7 FD analog
+[[cars]]
+id = "mazura_r7"
+brand = "Mazura"
+model = "R-7"
+class = "JDM/Drift"
+drivetrain = "RWD"
+look = "Sleek coupe, pop-up headlights, rotary scream"
+palette = { primary = "Yellow", secondary = "Black", accent = "Red" }
+mass_kg = 1240.0
+top_speed_kmh = 278.0
+accel = 84
+handling = 89
+drift = 95
+nitro_tier = "Dual"
+
+# real_dna: RX-8 analog
+[[cars]]
+id = "mazura_r8"
+brand = "Mazura"
+model = "R-8"
+class = "JDM/Drift"
+drivetrain = "RWD"
+look = "4-door coupe, rotary rev-happy chassis"
+palette = { primary = "White", secondary = "Blue", accent = "Black" }
+mass_kg = 1320.0
+top_speed_kmh = 255.0
+accel = 76
+handling = 87
+drift = 88
+nitro_tier = "Dual"
+
+# real_dna: CX-7 analog
+[[cars]]
+id = "mazura_cx7"
+brand = "Mazura"
+model = "CX-7"
+class = "JDM/SUV"
+drivetrain = "AWD"
+look = "Turbo crossover SUV, sculpted fenders"
+palette = { primary = "Dark Grey", secondary = "Black", accent = "Silver" }
+mass_kg = 1690.0
+top_speed_kmh = 224.0
+accel = 66
+handling = 72
+drift = 62
+nitro_tier = "Dual"
+
+# real_dna: Stinger analog
+[[cars]]
+id = "kai_sting"
+brand = "Kai"
+model = "Sting"
+class = "JDM/Sports Sedan"
+drivetrain = "RWD"
+look = "Fastback sedan, quad exhaust, aggressive stance"
+palette = { primary = "Red", secondary = "Grey", accent = "Black" }
+mass_kg = 1680.0
+top_speed_kmh = 272.0
+accel = 81
+handling = 79
+drift = 77
+nitro_tier = "Dual"
+
+# real_dna: EV6 GT analog
+[[cars]]
+id = "kai_esix_gt"
+brand = "Kai"
+model = "E-Six GT"
+class = "JDM/EV"
+drivetrain = "AWD"
+look = "Angular crossover, full-width rear light bar"
+palette = { primary = "Matte Grey", secondary = "Black", accent = "Neon Green" }
+mass_kg = 2050.0
+top_speed_kmh = 268.0
+accel = 91
+handling = 80
+drift = 74
+nitro_tier = "Dual"
+
+# real_dna: Cerato analog
+[[cars]]
+id = "kai_ceres"
+brand = "Kai"
+model = "Ceres"
+class = "JDM/Sedan"
+drivetrain = "FWD"
+look = "Compact daily-tuned sedan"
+palette = { primary = "White", secondary = "Grey", accent = "Black" }
+mass_kg = 1340.0
+top_speed_kmh = 236.0
+accel = 70
+handling = 78
+drift = 68
+nitro_tier = "Dual"
+
+# real_dna: Sportage analog
+[[cars]]
+id = "kai_sport"
+brand = "Kai"
+model = "Sport"
+class = "JDM/SUV"
+drivetrain = "AWD"
+look = "Modern angular SUV"
+palette = { primary = "Grey", secondary = "Silver", accent = "Black" }
+mass_kg = 1710.0
+top_speed_kmh = 220.0
+accel = 65
+handling = 71
+drift = 60
+nitro_tier = "Dual"
+
+# real_dna: M3 GTR E46 analog
+[[cars]]
+id = "bram_r3_gt"
+brand = "Bram"
+model = "R3 GT"
+class = "German/Touring/Supercar"
+drivetrain = "RWD"
+look = "Silver with deep blue dual center stripes, long cab-rearward hood, Hofmeister kink, bolted wide flares, quad squircle lights, twin-inlet grille"
+palette = { primary = "Silver", secondary = "Deep Blue", accent = "Black" }
+mass_kg = 1350.0
+top_speed_kmh = 308.0
+accel = 89
+handling = 92
+drift = 88
+nitro_tier = "Dual"
+mascot = true
+vertical_slice = true
+
+# real_dna: M5 analog
+[[cars]]
+id = "bram_r5"
+brand = "Bram"
+model = "R5"
+class = "German/Sports Sedan"
+drivetrain = "AWD"
+look = "4-door executive missile, quad exhaust, carbon roof"
+palette = { primary = "Black", secondary = "White", accent = "Carbon" }
+mass_kg = 1820.0
+top_speed_kmh = 305.0
+accel = 90
+handling = 84
+drift = 80
+nitro_tier = "Dual"
+
+# real_dna: M2 analog
+[[cars]]
+id = "bram_r2"
+brand = "Bram"
+model = "R2"
+class = "German/Coupe"
+drivetrain = "RWD"
+look = "Compact widebody coupe, short wheelbase"
+palette = { primary = "Yellow", secondary = "Black", accent = "Orange" }
+mass_kg = 1520.0
+top_speed_kmh = 282.0
+accel = 84
+handling = 89
+drift = 87
+nitro_tier = "Dual"
+
+# real_dna: X5 M analog
+[[cars]]
+id = "bram_x50_r"
+brand = "Bram"
+model = "X-50 R"
+class = "German/SUV"
+drivetrain = "AWD"
+look = "Performance SUV, wide arches, quad exhaust"
+palette = { primary = "Dark Grey", secondary = "Black", accent = "Silver" }
+mass_kg = 2180.0
+top_speed_kmh = 275.0
+accel = 83
+handling = 74
+drift = 66
+nitro_tier = "Dual"
+
+# real_dna: Golf GTI analog
+[[cars]]
+id = "volk_gt1"
+brand = "Volk"
+model = "GT-1"
+class = "Euro/Hatchback"
+drivetrain = "FWD"
+look = "5-door hot hatch, red grille accent stripe"
+palette = { primary = "White", secondary = "Black", accent = "Red" }
+mass_kg = 1360.0
+top_speed_kmh = 250.0
+accel = 76
+handling = 83
+drift = 72
+nitro_tier = "Dual"
+
+# real_dna: Golf R analog
+[[cars]]
+id = "volk_r"
+brand = "Volk"
+model = "R"
+class = "Euro/Hatchback"
+drivetrain = "AWD"
+look = "5-door AWD hatch, quad exhaust"
+palette = { primary = "Blue", secondary = "Black", accent = "Silver" }
+mass_kg = 1480.0
+top_speed_kmh = 268.0
+accel = 84
+handling = 86
+drift = 76
+nitro_tier = "Dual"
+
+# real_dna: Scirocco analog
+[[cars]]
+id = "volk_vento"
+brand = "Volk"
+model = "Vento"
+class = "Euro/Hatchback"
+drivetrain = "FWD"
+look = "3-door coupe hatch, wide rear arches"
+palette = { primary = "White", secondary = "Red", accent = "Black" }
+mass_kg = 1350.0
+top_speed_kmh = 254.0
+accel = 77
+handling = 84
+drift = 73
+nitro_tier = "Dual"
+
+# real_dna: Polo GTI analog
+[[cars]]
+id = "volk_p1"
+brand = "Volk"
+model = "P1"
+class = "Euro/Hatchback"
+drivetrain = "FWD"
+look = "Small nimble hot hatch with red trim"
+palette = { primary = "White", secondary = "Grey", accent = "Red" }
+mass_kg = 1210.0
+top_speed_kmh = 242.0
+accel = 75
+handling = 85
+drift = 74
+nitro_tier = "Dual"
+
+# real_dna: C63 AMG analog
+[[cars]]
+id = "merkur_c60_r"
+brand = "Merkur"
+model = "C-60 R"
+class = "German/Sports Sedan"
+drivetrain = "RWD"
+look = "4-door V8 sedan, quad exhaust, carbon splitter"
+palette = { primary = "Silver", secondary = "Black", accent = "Carbon" }
+mass_kg = 1690.0
+top_speed_kmh = 296.0
+accel = 87
+handling = 83
+drift = 86
+nitro_tier = "Dual"
+
+# real_dna: E63 AMG analog
+[[cars]]
+id = "merkur_e60_r"
+brand = "Merkur"
+model = "E-60 R"
+class = "German/Sports Sedan"
+drivetrain = "AWD"
+look = "Large 4-door autobahn bruiser"
+palette = { primary = "Black", secondary = "Silver", accent = "Chrome" }
+mass_kg = 1880.0
+top_speed_kmh = 302.0
+accel = 89
+handling = 82
+drift = 79
+nitro_tier = "Dual"
+
+# real_dna: G63 AMG analog
+[[cars]]
+id = "merkur_g60_r"
+brand = "Merkur"
+model = "G-60 R"
+class = "German/SUV"
+drivetrain = "AWD"
+look = "Boxy luxury off-roader, rear spare wheel, side pipes"
+palette = { primary = "Black", secondary = "White", accent = "Gold" }
+mass_kg = 2420.0
+top_speed_kmh = 240.0
+accel = 79
+handling = 66
+drift = 60
+nitro_tier = "Dual"
+
+# real_dna: A45 AMG analog
+[[cars]]
+id = "merkur_a40_r"
+brand = "Merkur"
+model = "A-40 R"
+class = "German/Hatchback"
+drivetrain = "AWD"
+look = "Compact aero hatch, quad exhaust, huge roof wing"
+palette = { primary = "Green", secondary = "Black", accent = "Yellow" }
+mass_kg = 1550.0
+top_speed_kmh = 272.0
+accel = 85
+handling = 86
+drift = 77
+nitro_tier = "Dual"
+
+# real_dna: Jesko analog
+[[cars]]
+id = "konig_storm"
+brand = "Konig"
+model = "Storm"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Long-tail hypercar, dihedral doors, massive top-mounted wing"
+palette = { primary = "White", secondary = "Carbon", accent = "Gold" }
+mass_kg = 1360.0
+top_speed_kmh = 425.0
+accel = 98
+handling = 93
+drift = 82
+nitro_tier = "Quad"
+
+# real_dna: Regera analog
+[[cars]]
+id = "konig_regen"
+brand = "Konig"
+model = "Regen"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Sleek direct-drive grand-touring hypercar"
+palette = { primary = "White", secondary = "Blue", accent = "Carbon" }
+mass_kg = 1420.0
+top_speed_kmh = 418.0
+accel = 97
+handling = 92
+drift = 81
+nitro_tier = "Quad"
+
+# real_dna: Agera analog
+[[cars]]
+id = "konig_blixt"
+brand = "Konig"
+model = "Blixt"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Long-tail aero coupe with orange accent striping"
+palette = { primary = "Silver", secondary = "White", accent = "Orange" }
+mass_kg = 1390.0
+top_speed_kmh = 420.0
+accel = 98
+handling = 93
+drift = 81
+nitro_tier = "Quad"
+
+# real_dna: CCXR analog
+[[cars]]
+id = "konig_vind"
+brand = "Konig"
+model = "Vind"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Wraparound curved windshield, raw carbon vents"
+palette = { primary = "Black", secondary = "White", accent = "Silver" }
+mass_kg = 1320.0
+top_speed_kmh = 412.0
+accel = 96
+handling = 94
+drift = 83
+nitro_tier = "Quad"
+
+# real_dna: Aventador analog
+[[cars]]
+id = "torro_aventino"
+brand = "Torro"
+model = "Aventino"
+class = "Supercar"
+drivetrain = "AWD"
+look = "Scissor doors, sharp wedge silhouette, screaming V12"
+palette = { primary = "Orange", secondary = "Black", accent = "Carbon" }
+mass_kg = 1575.0
+top_speed_kmh = 355.0
+accel = 95
+handling = 89
+drift = 82
+nitro_tier = "Quad"
+
+# real_dna: Huracan analog
+[[cars]]
+id = "torro_huron"
+brand = "Torro"
+model = "Huron"
+class = "Supercar"
+drivetrain = "AWD"
+look = "Compact hexagonal wedge, high-revving V10"
+palette = { primary = "Green", secondary = "Black", accent = "Carbon" }
+mass_kg = 1420.0
+top_speed_kmh = 338.0
+accel = 93
+handling = 91
+drift = 85
+nitro_tier = "Quad"
+vertical_slice = true
+
+# real_dna: Gallardo analog
+[[cars]]
+id = "torro_gallo"
+brand = "Torro"
+model = "Gallo"
+class = "Supercar"
+drivetrain = "AWD"
+look = "Compact classic wedge, crisp V10 howl"
+palette = { primary = "White", secondary = "Black", accent = "Silver" }
+mass_kg = 1440.0
+top_speed_kmh = 326.0
+accel = 90
+handling = 88
+drift = 84
+nitro_tier = "Dual"
+
+# real_dna: Urus analog
+[[cars]]
+id = "torro_urso"
+brand = "Torro"
+model = "Urso"
+class = "Supercar/SUV"
+drivetrain = "AWD"
+look = "Aggressive angular super-SUV"
+palette = { primary = "Yellow", secondary = "Black", accent = "Carbon" }
+mass_kg = 2190.0
+top_speed_kmh = 305.0
+accel = 88
+handling = 78
+drift = 70
+nitro_tier = "Dual"
+
+# real_dna: F8 analog
+[[cars]]
+id = "ferro_fiore"
+brand = "Ferro"
+model = "Fiore"
+class = "Supercar"
+drivetrain = "RWD"
+look = "Mid-engine twin-turbo V8 berlinetta"
+palette = { primary = "Red", secondary = "Black", accent = "Silver" }
+mass_kg = 1470.0
+top_speed_kmh = 342.0
+accel = 94
+handling = 93
+drift = 86
+nitro_tier = "Quad"
+
+# real_dna: SF90 analog
+[[cars]]
+id = "ferro_corsa"
+brand = "Ferro"
+model = "Corsa"
+class = "Hypercar"
+drivetrain = "AWD"
+look = "Hybrid flagship hypercar, sleek aero nose"
+palette = { primary = "Red", secondary = "Black", accent = "Carbon" }
+mass_kg = 1570.0
+top_speed_kmh = 358.0
+accel = 97
+handling = 95
+drift = 85
+nitro_tier = "Quad"
+
+# real_dna: 488 analog
+[[cars]]
+id = "ferro_strada"
+brand = "Ferro"
+model = "Strada"
+class = "Supercar"
+drivetrain = "RWD"
+look = "Mid-engine sculpted side intakes"
+palette = { primary = "Red", secondary = "Black", accent = "Yellow" }
+mass_kg = 1475.0
+top_speed_kmh = 336.0
+accel = 93
+handling = 92
+drift = 86
+nitro_tier = "Quad"
+
+# real_dna: 488 Pista analog
+[[cars]]
+id = "ferro_pista"
+brand = "Ferro"
+model = "Pista"
+class = "Supercar"
+drivetrain = "RWD"
+look = "Track-focused aero hood S-duct, racing stripe"
+palette = { primary = "Black", secondary = "Red", accent = "Carbon" }
+mass_kg = 1330.0
+top_speed_kmh = 346.0
+accel = 95
+handling = 96
+drift = 88
+nitro_tier = "Quad"
+
+# real_dna: Zonda analog
+[[cars]]
+id = "pavani_zephyr"
+brand = "Pavani"
+model = "Zephyr"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Quad center exhaust, teardrop cabin, exposed carbon"
+palette = { primary = "Silver", secondary = "Carbon", accent = "Blue" }
+mass_kg = 1280.0
+top_speed_kmh = 388.0
+accel = 96
+handling = 95
+drift = 84
+nitro_tier = "Quad"
+
+# real_dna: Huayra analog
+[[cars]]
+id = "pavani_boreas"
+brand = "Pavani"
+model = "Boreas"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Active aero flaps, gullwing doors, bespoke weave"
+palette = { primary = "Silver", secondary = "Carbon", accent = "Blue" }
+mass_kg = 1250.0
+top_speed_kmh = 394.0
+accel = 97
+handling = 96
+drift = 85
+nitro_tier = "Quad"
+
+# real_dna: Utopia analog
+[[cars]]
+id = "pavani_notus"
+brand = "Pavani"
+model = "Notus"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Sculpted analog hypercar, gated manual"
+palette = { primary = "Silver", secondary = "Blue", accent = "Tan" }
+mass_kg = 1310.0
+top_speed_kmh = 382.0
+accel = 95
+handling = 94
+drift = 83
+nitro_tier = "Quad"
+
+# real_dna: Imola analog
+[[cars]]
+id = "pavani_eurus"
+brand = "Pavani"
+model = "Eurus"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Track-focused exposed carbon fibre with gold accents"
+palette = { primary = "Carbon", secondary = "Black", accent = "Gold" }
+mass_kg = 1240.0
+top_speed_kmh = 398.0
+accel = 97
+handling = 96
+drift = 84
+nitro_tier = "Quad"
+
+# real_dna: Ghibli analog
+[[cars]]
+id = "mazzeri_mistral"
+brand = "Mazzeri"
+model = "Mistral"
+class = "Euro/Sports Sedan"
+drivetrain = "RWD"
+look = "4-door sport sedan, concave vertical-slat grille"
+palette = { primary = "Blue", secondary = "Black", accent = "Silver" }
+mass_kg = 1640.0
+top_speed_kmh = 298.0
+accel = 86
+handling = 84
+drift = 82
+nitro_tier = "Dual"
+
+# real_dna: Levante analog
+[[cars]]
+id = "mazzeri_levante"
+brand = "Mazzeri"
+model = "Levante"
+class = "Euro/SUV"
+drivetrain = "AWD"
+look = "Luxury performance SUV with chrome trim"
+palette = { primary = "White", secondary = "Blue", accent = "Chrome" }
+mass_kg = 2120.0
+top_speed_kmh = 288.0
+accel = 84
+handling = 76
+drift = 69
+nitro_tier = "Dual"
+
+# real_dna: GranTurismo analog
+[[cars]]
+id = "mazzeri_tempest"
+brand = "Mazzeri"
+model = "Tempest"
+class = "Euro/Coupe"
+drivetrain = "RWD"
+look = "Long-hood V8 grand tourer coupe"
+palette = { primary = "Silver", secondary = "Blue", accent = "Black" }
+mass_kg = 1580.0
+top_speed_kmh = 308.0
+accel = 88
+handling = 86
+drift = 84
+nitro_tier = "Dual"
+
+# real_dna: MC20 analog
+[[cars]]
+id = "mazzeri_tramontana"
+brand = "Mazzeri"
+model = "Tramontana"
+class = "Supercar"
+drivetrain = "RWD"
+look = "Mid-engine carbon tub supercar, butterfly doors"
+palette = { primary = "White", secondary = "Blue", accent = "Carbon" }
+mass_kg = 1470.0
+top_speed_kmh = 330.0
+accel = 92
+handling = 92
+drift = 85
+nitro_tier = "Quad"
+
+# real_dna: 500 analog
+[[cars]]
+id = "fio_cinq"
+brand = "Fio"
+model = "Cinq"
+class = "Euro/Hatchback"
+drivetrain = "FWD"
+look = "Tiny city hatch, round headlights, retro charm"
+palette = { primary = "Red", secondary = "White", accent = "Black" }
+mass_kg = 1040.0
+top_speed_kmh = 218.0
+accel = 69
+handling = 85
+drift = 74
+nitro_tier = "Dual"
+
+# real_dna: Panda analog
+[[cars]]
+id = "fio_orso"
+brand = "Fio"
+model = "Orso"
+class = "Euro/Hatchback"
+drivetrain = "AWD"
+look = "Boxy compact utility hatch"
+palette = { primary = "White", secondary = "Grey", accent = "Black" }
+mass_kg = 1120.0
+top_speed_kmh = 205.0
+accel = 64
+handling = 80
+drift = 70
+nitro_tier = "Dual"
+
+# real_dna: Bravo analog
+[[cars]]
+id = "fio_strada"
+brand = "Fio"
+model = "Strada"
+class = "Euro/Hatchback"
+drivetrain = "FWD"
+look = "Compact 5-door Euro hatch"
+palette = { primary = "Grey", secondary = "Blue", accent = "Black" }
+mass_kg = 1190.0
+top_speed_kmh = 224.0
+accel = 68
+handling = 81
+drift = 71
+nitro_tier = "Dual"
+
+# real_dna: 124 Spider analog
+[[cars]]
+id = "fio_brava"
+brand = "Fio"
+model = "Brava"
+class = "Euro/Roadster"
+drivetrain = "RWD"
+look = "Small classic roadster, round headlights"
+palette = { primary = "Red", secondary = "Black", accent = "Silver" }
+mass_kg = 1060.0
+top_speed_kmh = 234.0
+accel = 73
+handling = 88
+drift = 84
+nitro_tier = "Dual"
+
+# real_dna: Fiat 128 analog
+[[cars]]
+id = "fio_128_il_topo"
+brand = "Fio"
+model = "128 \"Il Topo\""
+class = "Sleeper"
+drivetrain = "RWD"
+look = "Rusted olive-grey beater sedan with primer door outside; hidden unbreakable carbon-fiber tub, roll cage, V12 swap, and Quad Nitro inside"
+palette = { primary = "Faded Olive", secondary = "Primer Grey", accent = "Rust" }
+mass_kg = 980.0
+top_speed_kmh = 318.0
+accel = 94
+handling = 96
+drift = 98
+nitro_tier = "Quad"
+secret = true
+vertical_slice = true
+carbon_unbreakable = true
+heat_detection_mult = 1.75
+heat_escalation_mult = 1.8
+heat_decay_mult = 0.6
+cop_spawn_bias = 0.4
+los_break_bonus = 0.25
+bounty_mult = 1.75
+
+# real_dna: Challenger analog
+[[cars]]
+id = "dredge_fury"
+brand = "Dredge"
+model = "Fury"
+class = "Muscle"
+drivetrain = "RWD"
+look = "Long muscle coupe, wide retro grille"
+palette = { primary = "Black", secondary = "Red", accent = "Chrome" }
+mass_kg = 1860.0
+top_speed_kmh = 304.0
+accel = 90
+handling = 75
+drift = 88
+nitro_tier = "Dual"
+
+# real_dna: Charger analog
+[[cars]]
+id = "dredge_charge"
+brand = "Dredge"
+model = "Charge"
+class = "Muscle"
+drivetrain = "RWD"
+look = "4-door aggressive muscle sedan"
+palette = { primary = "Black", secondary = "Grey", accent = "Red" }
+mass_kg = 1910.0
+top_speed_kmh = 298.0
+accel = 88
+handling = 74
+drift = 87
+nitro_tier = "Dual"
+vertical_slice = true
+
+# real_dna: Hellcat analog
+[[cars]]
+id = "dredge_reaper"
+brand = "Dredge"
+model = "Reaper"
+class = "Muscle"
+drivetrain = "RWD"
+look = "Supercharged muscle coupe, huge hood scoop"
+palette = { primary = "Red", secondary = "Black", accent = "Carbon" }
+mass_kg = 1940.0
+top_speed_kmh = 322.0
+accel = 94
+handling = 76
+drift = 90
+nitro_tier = "Quad"
+
+# real_dna: Viper analog
+[[cars]]
+id = "dredge_brimstone"
+brand = "Dredge"
+model = "Brimstone"
+class = "Supercar"
+drivetrain = "RWD"
+look = "Long-hood V10 raw American supercar coupe"
+palette = { primary = "Red", secondary = "Yellow", accent = "Black" }
+mass_kg = 1520.0
+top_speed_kmh = 336.0
+accel = 93
+handling = 85
+drift = 89
+nitro_tier = "Quad"
+
+# real_dna: Mustang analog
+[[cars]]
+id = "fjord_stallion"
+brand = "Fjord"
+model = "Stallion"
+class = "Muscle"
+drivetrain = "RWD"
+look = "Fastback muscle coupe, aggressive grille"
+palette = { primary = "Red", secondary = "Blue", accent = "Black" }
+mass_kg = 1680.0
+top_speed_kmh = 290.0
+accel = 86
+handling = 81
+drift = 86
+nitro_tier = "Dual"
+
+# real_dna: Shelby GT500 analog
+[[cars]]
+id = "fjord_fang"
+brand = "Fjord"
+model = "Fang"
+class = "Muscle"
+drivetrain = "RWD"
+look = "Supercharged track muscle, vented hood, dual stripes"
+palette = { primary = "White", secondary = "Blue", accent = "Black" }
+mass_kg = 1740.0
+top_speed_kmh = 318.0
+accel = 92
+handling = 85
+drift = 87
+nitro_tier = "Quad"
+
+# real_dna: Interceptor analog
+[[cars]]
+id = "fjord_enforcer"
+brand = "Fjord"
+model = "Enforcer"
+class = "Muscle/Police"
+drivetrain = "AWD"
+look = "Heavy-duty pursuit sedan, pushbar, black/white livery"
+palette = { primary = "Black", secondary = "White", accent = "Silver" }
+mass_kg = 1980.0
+top_speed_kmh = 266.0
+accel = 81
+handling = 77
+drift = 74
+nitro_tier = "Dual"
+
+# real_dna: Bronco analog
+[[cars]]
+id = "fjord_mesa"
+brand = "Fjord"
+model = "Mesa"
+class = "Muscle/SUV"
+drivetrain = "AWD"
+look = "Boxy heritage off-road SUV, high clearance"
+palette = { primary = "Brown", secondary = "Black", accent = "Tan" }
+mass_kg = 2140.0
+top_speed_kmh = 218.0
+accel = 72
+handling = 70
+drift = 66
+nitro_tier = "Dual"
+
+# real_dna: Wrangler analog
+[[cars]]
+id = "jep_ridge"
+brand = "Jep"
+model = "Ridge"
+class = "Off-road SUV"
+drivetrain = "AWD"
+look = "Round headlights, 7-slot grille, boxy trail rig"
+palette = { primary = "Green", secondary = "Black", accent = "Silver" }
+mass_kg = 2020.0
+top_speed_kmh = 206.0
+accel = 68
+handling = 71
+drift = 64
+nitro_tier = "Dual"
+
+# real_dna: Grand Cherokee analog
+[[cars]]
+id = "jep_summit"
+brand = "Jep"
+model = "Summit"
+class = "SUV"
+drivetrain = "AWD"
+look = "Large performance SUV with chrome trim"
+palette = { primary = "Black", secondary = "Chrome", accent = "Silver" }
+mass_kg = 2260.0
+top_speed_kmh = 284.0
+accel = 87
+handling = 72
+drift = 68
+nitro_tier = "Dual"
+
+# real_dna: Cherokee analog
+[[cars]]
+id = "jep_canyon"
+brand = "Jep"
+model = "Canyon"
+class = "SUV"
+drivetrain = "AWD"
+look = "Mid-size rugged SUV"
+palette = { primary = "Grey", secondary = "Black", accent = "Silver" }
+mass_kg = 2110.0
+top_speed_kmh = 214.0
+accel = 70
+handling = 72
+drift = 65
+nitro_tier = "Dual"
+
+# real_dna: Renegade/Compass analog
+[[cars]]
+id = "jep_trail"
+brand = "Jep"
+model = "Trail"
+class = "SUV"
+drivetrain = "AWD"
+look = "Compact urban-trail SUV"
+palette = { primary = "Red", secondary = "Black", accent = "Grey" }
+mass_kg = 1650.0
+top_speed_kmh = 210.0
+accel = 69
+handling = 74
+drift = 67
+nitro_tier = "Dual"
+
+# real_dna: Veyron analog
+[[cars]]
+id = "bugat_valois"
+brand = "Bugat"
+model = "Valois"
+class = "Hypercar"
+drivetrain = "AWD"
+look = "W16 quad-turbo, curved two-tone body"
+palette = { primary = "Silver", secondary = "Blue", accent = "Black" }
+mass_kg = 1880.0
+top_speed_kmh = 415.0
+accel = 98
+handling = 89
+drift = 76
+nitro_tier = "Quad"
+
+# real_dna: Chiron analog
+[[cars]]
+id = "bugat_sarthe"
+brand = "Bugat"
+model = "Sarthe"
+class = "Hypercar"
+drivetrain = "AWD"
+look = "Aggressive quad-turbo W16 hypercar, C-curve side"
+palette = { primary = "Blue", secondary = "Black", accent = "Carbon" }
+mass_kg = 1920.0
+top_speed_kmh = 438.0
+accel = 99
+handling = 90
+drift = 75
+nitro_tier = "Quad"
+
+# real_dna: Bolide analog
+[[cars]]
+id = "bugat_corsa"
+brand = "Bugat"
+model = "Corsa"
+class = "Hypercar"
+drivetrain = "AWD"
+look = "Track-only X-wing aero carbon hypercar"
+palette = { primary = "Blue", secondary = "Black", accent = "Carbon" }
+mass_kg = 1450.0
+top_speed_kmh = 428.0
+accel = 99
+handling = 96
+drift = 79
+nitro_tier = "Quad"
+
+# real_dna: Divo analog
+[[cars]]
+id = "bugat_ardenne"
+brand = "Bugat"
+model = "Ardenne"
+class = "Hypercar"
+drivetrain = "AWD"
+look = "Lightweight corner-carving carbon hypercar"
+palette = { primary = "Blue", secondary = "Black", accent = "Cyan" }
+mass_kg = 1840.0
+top_speed_kmh = 418.0
+accel = 98
+handling = 94
+drift = 78
+nitro_tier = "Quad"
+
+# real_dna: DB9 analog
+[[cars]]
+id = "aster_gt_one"
+brand = "Aster"
+model = "GT-One"
+class = "GT"
+drivetrain = "RWD"
+look = "Long hood, elegant British grand tourer"
+palette = { primary = "Silver", secondary = "Grey", accent = "Black" }
+mass_kg = 1690.0
+top_speed_kmh = 318.0
+accel = 89
+handling = 88
+drift = 84
+nitro_tier = "Dual"
+
+# real_dna: Vantage analog
+[[cars]]
+id = "aster_vant"
+brand = "Aster"
+model = "Vant"
+class = "GT"
+drivetrain = "RWD"
+look = "Compact muscular GT coupe, wide mesh grille"
+palette = { primary = "Racing Green", secondary = "Grey", accent = "Black" }
+mass_kg = 1580.0
+top_speed_kmh = 312.0
+accel = 88
+handling = 90
+drift = 86
+nitro_tier = "Dual"
+
+# real_dna: Vanquish analog
+[[cars]]
+id = "aster_vanish"
+brand = "Aster"
+model = "Vanish"
+class = "GT"
+drivetrain = "RWD"
+look = "Long-hood V12 flagship GT"
+palette = { primary = "Silver", secondary = "Grey", accent = "Carbon" }
+mass_kg = 1660.0
+top_speed_kmh = 334.0
+accel = 91
+handling = 89
+drift = 84
+nitro_tier = "Quad"
+
+# real_dna: Valkyrie analog
+[[cars]]
+id = "aster_valiant"
+brand = "Aster"
+model = "Valiant"
+class = "Hypercar"
+drivetrain = "RWD"
+look = "Extreme Formula-style ground-effect aero hypercar"
+palette = { primary = "Black", secondary = "Red", accent = "Carbon" }
+mass_kg = 1220.0
+top_speed_kmh = 396.0
+accel = 97
+handling = 97
+drift = 82
+nitro_tier = "Quad"
+

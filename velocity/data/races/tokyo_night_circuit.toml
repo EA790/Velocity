@@ -1,0 +1,16 @@
+id = "tokyo_night_circuit"
+name = "Tokyo Shibuya & Wangan Midnight Circuit"
+city = "tokyo"
+mode = "Circuit"
+time_of_day = "Night"
+laps = 2
+driver_count = 5
+barriers_enabled = true
+reward_cash = 38000
+checkpoint_nodes = [4200, 4206, 4758, 4752, 4200]
+
+[[shortcuts]]
+from_node = 4206
+to_node = 4758
+allowed_in_circuit = true
+name = "Omotesando Service Ramp"

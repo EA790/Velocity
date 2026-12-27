@@ -1,0 +1,54 @@
+# Velocity — Interconnected 3-Island Triangle World Map
+# Layout: Barcelona (TOP/North), Los Angeles (BOTTOM/South), Tokyo (LEFT/West).
+# Every city connects directly to both other cities via dedicated bridge/tunnel corridors.
+
+world_name = "Velocity Triangle Archipelago"
+chunk_size_m = 256.0
+
+[[islands]]
+id = "barcelona"
+name = "Barcelona"
+position = "North"
+center_km = [0.0, 8.5]
+
+[[islands]]
+id = "los_angeles"
+name = "Los Angeles"
+position = "South"
+center_km = [0.0, -8.5]
+
+[[islands]]
+id = "tokyo"
+name = "Tokyo"
+position = "West"
+center_km = [-11.0, 0.0]
+
+[[corridors]]
+id = "corridor_bcn_la"
+from_city = "Barcelona"
+to_city = "Los Angeles"
+kind = "VerticalCentralBridgeTunnel"
+length_km = 9.2
+lanes = 6
+speed_limit_kmh = 160
+interchange_plaza = "Central Spine Interchange Plaza"
+
+[[corridors]]
+id = "corridor_bcn_tyo"
+from_city = "Barcelona"
+to_city = "Tokyo"
+kind = "NorthWestBridgeTunnel"
+length_km = 10.4
+lanes = 6
+speed_limit_kmh = 160
+interchange_plaza = "North-West Horizon Interchange Plaza"
+
+[[corridors]]
+id = "corridor_tyo_la"
+from_city = "Tokyo"
+to_city = "Los Angeles"
+kind = "SouthWestBridgeTunnel"
+length_km = 10.6
+lanes = 6
+speed_limit_kmh = 160
+interchange_plaza = "South-West Pacific Interchange Plaza"

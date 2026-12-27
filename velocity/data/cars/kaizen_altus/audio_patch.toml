@@ -1,0 +1,5 @@
+engine_layout = "I6"
+idle_rpm = 900
+redline_rpm = 7800
+turbo_spool = true
+nitro_bottles = 2

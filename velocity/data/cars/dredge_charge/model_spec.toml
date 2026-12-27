@@ -1,0 +1,18 @@
+# Detailed Rigged Car Model Spec — Dredge Charge
+id = "dredge_charge"
+name = "Dredge Charge"
+length_m = 5.04
+width_m = 1.92
+height_m = 1.46
+wheelbase_m = 3.05
+ground_clearance_m = 0.12
+panels = ["hood", "roof", "door_l", "door_r", "fender_fl", "fender_fr", "quarter_rl", "quarter_rr", "trunk", "bumper_f", "bumper_r", "spoiler"]
+glass_panes = ["windshield", "rear_window", "side_window_l", "side_window_r"]
+wheels = ["wheel_fl", "wheel_fr", "wheel_rl", "wheel_rr"]
+roll_cage = false
+engine_layout = "V8"
+turbo_count = 1
+nitro_bottles = 2
+lod0_target_tris = 13600
+lod1_target_tris = 6800
+lod2_target_tris = 3400

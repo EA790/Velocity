@@ -1,0 +1,10 @@
+id = "tokyo_free_roam"
+name = "Tokyo Free Roam"
+city = "tokyo"
+mode = "FreeRoam"
+time_of_day = "Night"
+laps = 0
+driver_count = 1
+barriers_enabled = false
+reward_cash = 0
+checkpoint_nodes = []

@@ -1,0 +1,250 @@
+# Velocity — Los Angeles Island (South of 3-Island Triangle)
+# Real street & district names; commercial signage & landmarks fictionalized.
+name = "Los Angeles"
+island_position = "South"
+bounds_min = [-2800.0, -50.0, -2800.0]
+bounds_max = [2800.0, 260.0, 2800.0]
+
+[[corridors]]
+target_city = "Barcelona"
+corridor_type = "VerticalCentralBridgeTunnel"
+entry_point = [0.0, 12.0, -2650.0]
+
+[[corridors]]
+target_city = "Tokyo"
+corridor_type = "SouthWestBridgeTunnel"
+entry_point = [-2650.0, 12.0, -400.0]
+
+[[districts]]
+id = "la_downtown"
+name = "Downtown Grid"
+center = [0.0, 0.0, 0.0]
+radius = 900.0
+surface = "Asphalt"
+cop_density = 0.85
+
+[[districts]]
+id = "la_freeway"
+name = "Freeway Loop"
+center = [450.0, 14.0, -800.0]
+radius = 1250.0
+surface = "Concrete"
+cop_density = 0.70
+
+[[districts]]
+id = "la_canal"
+name = "Concrete Drainage Canal"
+center = [980.0, -12.0, 350.0]
+radius = 720.0
+surface = "Concrete"
+cop_density = 0.45
+
+[[districts]]
+id = "la_pch"
+name = "Coastal PCH"
+center = [-1500.0, 6.0, 750.0]
+radius = 950.0
+surface = "Asphalt"
+cop_density = 0.55
+
+[[districts]]
+id = "la_back_alleys"
+name = "Back-Alley Shortcuts"
+center = [-780.0, 0.0, 620.0]
+radius = 650.0
+surface = "WornAsphalt"
+cop_density = 0.30
+
+[[landmarks]]
+id = "la_harbor_gate"
+name = "Harbor Gate"
+district_id = "la_pch"
+position = [-1720.0, 18.0, 920.0]
+fictionalized_note = "Original suspension span silhouette; no real bridge logos"
+
+[[safehouses]]
+id = "la_safehouse_dt"
+name = "Downtown Underground Garage"
+position = [-220.0, 0.0, 180.0]
+cooldown_radius = 45.0
+
+[[safehouses]]
+id = "la_safehouse_harbor"
+name = "Harbor District Lockup"
+position = [-1420.0, 4.0, 880.0]
+cooldown_radius = 50.0
+
+[[hidden_spots]]
+id = "la_fio_128_garage"
+name = "The Old Man's Alley Garage (Fio 128 Il Topo)"
+district_id = "la_back_alleys"
+position = [-820.0, 0.0, 660.0]
+unlocks_car_id = "fio_128_il_topo"
+requires_blacklist_rank = 7
+
+[[road_nodes]]
+id = 1
+pos = [-600.0, 0.0, -120.0]
+elevation_m = 88.0
+
+[[road_nodes]]
+id = 2
+pos = [0.0, 0.0, 0.0]
+elevation_m = 91.0
+
+[[road_nodes]]
+id = 3
+pos = [620.0, 0.0, 120.0]
+elevation_m = 86.0
+
+[[road_nodes]]
+id = 4
+pos = [0.0, 14.0, -820.0]
+elevation_m = 104.0
+
+[[road_nodes]]
+id = 5
+pos = [-1500.0, 6.0, 750.0]
+elevation_m = 12.0
+
+[[road_nodes]]
+id = 6
+pos = [-780.0, 0.0, 620.0]
+elevation_m = 74.0
+
+[[roads]]
+street_name = "Wilshire Blvd"
+from_node = 1
+to_node = 2
+lanes = 4
+speed_limit_kmh = 65
+road_class = "Arterial"
+slope_deg = 0.8
+
+[[roads]]
+street_name = "Figueroa St"
+from_node = 2
+to_node = 3
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = -0.5
+
+[[roads]]
+street_name = "Sunset Blvd"
+from_node = 1
+to_node = 4
+lanes = 4
+speed_limit_kmh = 70
+road_class = "Arterial"
+slope_deg = 2.1
+
+[[roads]]
+street_name = "Hollywood Blvd"
+from_node = 2
+to_node = 4
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = 1.4
+
+[[roads]]
+street_name = "Pacific Coast Hwy"
+from_node = 5
+to_node = 1
+lanes = 4
+speed_limit_kmh = 90
+road_class = "Highway"
+slope_deg = 1.8
+
+[[roads]]
+street_name = "Cesar Chavez Ave"
+from_node = 2
+to_node = 6
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = -1.0
+
+[[roads]]
+street_name = "7th St"
+from_node = 2
+to_node = 3
+lanes = 3
+speed_limit_kmh = 55
+road_class = "Arterial"
+slope_deg = 0.2
+
+[[roads]]
+street_name = "Grand Ave"
+from_node = 1
+to_node = 2
+lanes = 3
+speed_limit_kmh = 55
+road_class = "Arterial"
+slope_deg = 1.1
+
+[[roads]]
+street_name = "I-10"
+from_node = 5
+to_node = 3
+lanes = 6
+speed_limit_kmh = 120
+road_class = "Highway"
+slope_deg = 0.9
+
+[[roads]]
+street_name = "I-110"
+from_node = 4
+to_node = 6
+lanes = 6
+speed_limit_kmh = 120
+road_class = "Highway"
+slope_deg = -1.2
+
+[[roads]]
+street_name = "I-5"
+from_node = 4
+to_node = 3
+lanes = 6
+speed_limit_kmh = 125
+road_class = "Highway"
+slope_deg = 1.5
+
+[[events]]
+id = "la_day_sprint_01"
+name = "Overpass Rush"
+kind = "Sprint"
+time_of_day = "Day"
+district_id = "la_freeway"
+start_pos = [120.0, 14.0, -600.0]
+reward_cash = 15000
+
+[[events]]
+id = "la_night_drift_01"
+name = "Canal Apex"
+kind = "Drift"
+time_of_day = "Night"
+district_id = "la_canal"
+start_pos = [880.0, -12.0, 200.0]
+reward_cash = 22000
+
+[[events]]
+id = "la_pursuit_bounty_01"
+name = "Heatwave Run"
+kind = "Pursuit"
+time_of_day = "Day"
+district_id = "la_downtown"
+start_pos = [40.0, 0.0, -90.0]
+reward_cash = 35000
+
+[[events]]
+id = "la_secret_old_mans_fio"
+name = "The Old Man's Fio"
+kind = "SecretUnlock"
+time_of_day = "Night"
+district_id = "la_back_alleys"
+start_pos = [-820.0, 0.0, 660.0]
+reward_cash = 50000
+requires_blacklist_rank = 7
+unlocks_car_id = "fio_128_il_topo"

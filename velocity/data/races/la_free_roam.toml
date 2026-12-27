@@ -1,0 +1,10 @@
+id = "la_free_roam"
+name = "Los Angeles Free Roam"
+city = "los_angeles"
+mode = "FreeRoam"
+time_of_day = "Day"
+laps = 0
+driver_count = 1
+barriers_enabled = false
+reward_cash = 0
+checkpoint_nodes = []

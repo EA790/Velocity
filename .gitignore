@@ -1,0 +1,7 @@
+target/
+android/build/
+android/app/build/
+*.apk
+*.keystore
+key.properties
+.env

@@ -1,0 +1,18 @@
+# Detailed Rigged Car Model Spec — Bram R3 GT
+id = "bram_r3_gt"
+name = "Bram R3 GT"
+length_m = 4.5
+width_m = 1.88
+height_m = 1.34
+wheelbase_m = 2.73
+ground_clearance_m = 0.12
+panels = ["hood", "roof", "door_l", "door_r", "fender_fl", "fender_fr", "quarter_rl", "quarter_rr", "trunk", "bumper_f", "bumper_r", "spoiler"]
+glass_panes = ["windshield", "rear_window", "side_window_l", "side_window_r"]
+wheels = ["wheel_fl", "wheel_fr", "wheel_rl", "wheel_rr"]
+roll_cage = false
+engine_layout = "I6"
+turbo_count = 2
+nitro_bottles = 2
+lod0_target_tris = 14800
+lod1_target_tris = 7400
+lod2_target_tris = 3700

@@ -1,0 +1,10 @@
+id = "barcelona_free_roam"
+name = "Barcelona Free Roam"
+city = "barcelona"
+mode = "FreeRoam"
+time_of_day = "Day"
+laps = 0
+driver_count = 1
+barriers_enabled = false
+reward_cash = 0
+checkpoint_nodes = []

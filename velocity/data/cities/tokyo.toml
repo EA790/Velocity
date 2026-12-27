@@ -1,0 +1,188 @@
+# Velocity — Tokyo Island (West / Left of 3-Island Triangle)
+# Real street & district names; commercial signage & landmarks fictionalized.
+name = "Tokyo"
+island_position = "West"
+bounds_min = [-2600.0, -20.0, -2600.0]
+bounds_max = [2600.0, 420.0, 2600.0]
+
+[[corridors]]
+target_city = "Barcelona"
+corridor_type = "NorthWestBridgeTunnel"
+entry_point = [2400.0, 14.0, -900.0]
+
+[[corridors]]
+target_city = "Los Angeles"
+corridor_type = "SouthWestBridgeTunnel"
+entry_point = [2400.0, 14.0, 900.0]
+
+[[districts]]
+id = "tyo_shibuya"
+name = "Shibuya Crossing"
+center = [0.0, 18.0, 0.0]
+radius = 750.0
+surface = "Asphalt"
+cop_density = 0.85
+
+[[districts]]
+id = "tyo_wangan"
+name = "Wangan Expressway Loop"
+center = [980.0, 22.0, 320.0]
+radius = 1350.0
+surface = "Concrete"
+cop_density = 0.65
+
+[[districts]]
+id = "tyo_touge"
+name = "Touge Mountains"
+center = [-1450.0, 310.0, -280.0]
+radius = 920.0
+surface = "Asphalt"
+cop_density = 0.25
+
+[[districts]]
+id = "tyo_containers"
+name = "Shipping Container Alley"
+center = [1120.0, 4.0, 1180.0]
+radius = 680.0
+surface = "Concrete"
+cop_density = 0.35
+
+[[districts]]
+id = "tyo_neon_docks"
+name = "Neon Docks"
+center = [420.0, 6.0, 1020.0]
+radius = 640.0
+surface = "WetAsphalt"
+cop_density = 0.55
+
+[[landmarks]]
+id = "tyo_neon_spire"
+name = "Neon Spire"
+district_id = "tyo_shibuya"
+position = [380.0, 24.0, -210.0]
+fictionalized_note = "Original lattice steel tower with warm amber beacon; replaces Tokyo Tower"
+
+[[landmarks]]
+id = "tyo_bay_beacon"
+name = "Bay Beacon"
+district_id = "tyo_wangan"
+position = [1150.0, 28.0, -340.0]
+fictionalized_note = "Original tapered observation tower; Skytree-inspired silhouette"
+
+[[safehouses]]
+id = "tyo_safehouse_shibuya"
+name = "Shibuya Underground Deck"
+position = [-140.0, 14.0, 110.0]
+cooldown_radius = 45.0
+
+[[safehouses]]
+id = "tyo_safehouse_docks"
+name = "Odaiba Container Yard"
+position = [1080.0, 4.0, 1120.0]
+cooldown_radius = 55.0
+
+[[road_nodes]]
+id = 1
+pos = [0.0, 18.0, 0.0]
+elevation_m = 22.0
+
+[[road_nodes]]
+id = 2
+pos = [980.0, 22.0, 320.0]
+elevation_m = 18.0
+
+[[road_nodes]]
+id = 3
+pos = [-1450.0, 310.0, -280.0]
+elevation_m = 365.0
+
+[[road_nodes]]
+id = 4
+pos = [420.0, 6.0, 1020.0]
+elevation_m = 6.0
+
+[[road_nodes]]
+id = 5
+pos = [1120.0, 4.0, 1180.0]
+elevation_m = 4.0
+
+[[roads]]
+street_name = "Shibuya Crossing"
+from_node = 1
+to_node = 4
+lanes = 6
+speed_limit_kmh = 50
+road_class = "Arterial"
+slope_deg = -0.9
+
+[[roads]]
+street_name = "Route 246"
+from_node = 1
+to_node = 3
+lanes = 6
+speed_limit_kmh = 80
+road_class = "Highway"
+slope_deg = 8.4
+
+[[roads]]
+street_name = "Shuto Expressway"
+from_node = 2
+to_node = 5
+lanes = 6
+speed_limit_kmh = 130
+road_class = "Highway"
+slope_deg = -0.7
+
+[[roads]]
+street_name = "Meiji-dori"
+from_node = 1
+to_node = 2
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = 0.4
+
+[[roads]]
+street_name = "Omotesando"
+from_node = 1
+to_node = 2
+lanes = 4
+speed_limit_kmh = 50
+road_class = "Arterial"
+slope_deg = 1.2
+
+[[roads]]
+street_name = "Roppongi-dori"
+from_node = 2
+to_node = 4
+lanes = 6
+speed_limit_kmh = 65
+road_class = "Arterial"
+slope_deg = -1.1
+
+[[roads]]
+street_name = "Yasukuni-dori"
+from_node = 1
+to_node = 3
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = 6.5
+
+[[events]]
+id = "tyo_wangan_midnight"
+name = "Wangan Midnight Run"
+kind = "Sprint"
+time_of_day = "Night"
+district_id = "tyo_wangan"
+start_pos = [940.0, 22.0, 280.0]
+reward_cash = 45000
+
+[[events]]
+id = "tyo_touge_drift"
+name = "Hakone Touge Descent"
+kind = "Drift"
+time_of_day = "Night"
+district_id = "tyo_touge"
+start_pos = [-1420.0, 310.0, -260.0]
+reward_cash = 40000

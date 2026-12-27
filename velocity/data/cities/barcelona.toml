@@ -1,0 +1,197 @@
+# Velocity — Barcelona Island (North / Top of 3-Island Triangle)
+# Real street & district names; commercial signage & landmarks fictionalized.
+name = "Barcelona"
+island_position = "North"
+bounds_min = [-2400.0, -20.0, -2400.0]
+bounds_max = [2400.0, 280.0, 2400.0]
+
+[[corridors]]
+target_city = "Los Angeles"
+corridor_type = "VerticalCentralBridgeTunnel"
+entry_point = [0.0, 12.0, 2250.0]
+
+[[corridors]]
+target_city = "Tokyo"
+corridor_type = "NorthWestBridgeTunnel"
+entry_point = [-2250.0, 12.0, 300.0]
+
+[[districts]]
+id = "bcn_gothic"
+name = "Gothic Quarter"
+center = [0.0, 8.0, 150.0]
+radius = 650.0
+surface = "Cobblestone"
+cop_density = 0.60
+
+[[districts]]
+id = "bcn_eixample"
+name = "Eixample"
+center = [0.0, 28.0, -520.0]
+radius = 950.0
+surface = "Asphalt"
+cop_density = 0.80
+
+[[districts]]
+id = "bcn_montjuic"
+name = "Mountain Switchbacks (Montjuic)"
+center = [-980.0, 145.0, 420.0]
+radius = 780.0
+surface = "Asphalt"
+cop_density = 0.40
+
+[[districts]]
+id = "bcn_barceloneta"
+name = "Coastal Barceloneta"
+center = [920.0, 4.0, 480.0]
+radius = 620.0
+surface = "Asphalt"
+cop_density = 0.65
+
+[[districts]]
+id = "bcn_marina"
+name = "Marina"
+center = [1250.0, 3.0, 720.0]
+radius = 520.0
+surface = "Concrete"
+cop_density = 0.50
+
+[[landmarks]]
+id = "bcn_gothic_spire"
+name = "Gothic Spire"
+district_id = "bcn_eixample"
+position = [240.0, 35.0, -680.0]
+fictionalized_note = "Original modernist stone spire silhouette; non-religious civic tower"
+
+[[landmarks]]
+id = "bcn_castle_ridge"
+name = "Castle Ridge"
+district_id = "bcn_montjuic"
+position = [-1080.0, 173.0, 510.0]
+fictionalized_note = "Fictionalized hilltop fortress overlook above Montjuic switchbacks"
+
+[[safehouses]]
+id = "bcn_safehouse_eixample"
+name = "Eixample Courtyard Vault"
+position = [-160.0, 26.0, -490.0]
+cooldown_radius = 45.0
+
+[[safehouses]]
+id = "bcn_safehouse_marina"
+name = "Marina Boatyard"
+position = [1180.0, 3.0, 690.0]
+cooldown_radius = 50.0
+
+[[road_nodes]]
+id = 1
+pos = [0.0, 8.0, 150.0]
+elevation_m = 12.0
+
+[[road_nodes]]
+id = 2
+pos = [0.0, 28.0, -520.0]
+elevation_m = 42.0
+
+[[road_nodes]]
+id = 3
+pos = [-980.0, 145.0, 420.0]
+elevation_m = 173.0
+
+[[road_nodes]]
+id = 4
+pos = [920.0, 4.0, 480.0]
+elevation_m = 5.0
+
+[[road_nodes]]
+id = 5
+pos = [0.0, 12.0, 1650.0]
+elevation_m = 14.0
+
+[[roads]]
+street_name = "Las Ramblas"
+from_node = 1
+to_node = 4
+lanes = 2
+speed_limit_kmh = 50
+road_class = "Alley"
+slope_deg = -0.6
+
+[[roads]]
+street_name = "Passeig de Gracia"
+from_node = 1
+to_node = 2
+lanes = 4
+speed_limit_kmh = 60
+road_class = "Arterial"
+slope_deg = 2.4
+
+[[roads]]
+street_name = "Avinguda Diagonal"
+from_node = 2
+to_node = 4
+lanes = 6
+speed_limit_kmh = 80
+road_class = "Arterial"
+slope_deg = -1.8
+
+[[roads]]
+street_name = "Gran Via"
+from_node = 3
+to_node = 2
+lanes = 6
+speed_limit_kmh = 70
+road_class = "Arterial"
+slope_deg = -5.2
+
+[[roads]]
+street_name = "Carrer de Balmes"
+from_node = 1
+to_node = 2
+lanes = 4
+speed_limit_kmh = 55
+road_class = "Arterial"
+slope_deg = 3.1
+
+[[roads]]
+street_name = "Ronda de Dalt"
+from_node = 2
+to_node = 3
+lanes = 6
+speed_limit_kmh = 100
+road_class = "Highway"
+slope_deg = 6.8
+
+[[roads]]
+street_name = "C-31"
+from_node = 3
+to_node = 5
+lanes = 6
+speed_limit_kmh = 110
+road_class = "Highway"
+slope_deg = -4.9
+
+[[roads]]
+street_name = "B-10"
+from_node = 4
+to_node = 5
+lanes = 6
+speed_limit_kmh = 100
+road_class = "Highway"
+slope_deg = 0.5
+
+[[events]]
+id = "bcn_montjuic_switchbacks"
+name = "Castle Ridge Hairpins"
+kind = "Drift"
+time_of_day = "Night"
+district_id = "bcn_montjuic"
+start_pos = [-960.0, 145.0, 400.0]
+reward_cash = 32000
+
+[[events]]
+id = "bcn_diagonal_sprint"
+name = "Diagonal Blitz"
+kind = "Sprint"
+time_of_day = "Day"
+district_id = "bcn_eixample"
+start_pos = [40.0, 28.0, -500.0]
+reward_cash = 28000

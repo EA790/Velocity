@@ -1,0 +1,5 @@
+engine_layout = "V10"
+idle_rpm = 900
+redline_rpm = 8700
+turbo_spool = false
+nitro_bottles = 4

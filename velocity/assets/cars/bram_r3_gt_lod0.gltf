@@ -1,0 +1,235 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Velocity Car Authoring Pipeline (TSBE)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "bram_r3_gt",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "chassis_root",
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "interior_cockpit",
+      "extras": {
+        "roll_cage": false
+      }
+    },
+    {
+      "name": "engine_bay",
+      "extras": {
+        "layout": "I6",
+        "turbos": 2,
+        "nitro_bottles": 2
+      }
+    },
+    {
+      "name": "body_panels",
+      "children": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "glass_panes",
+      "children": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "name": "wheels_rig",
+      "children": [
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "name": "skeleton_armature",
+      "extras": {
+        "bone_count": 22
+      }
+    },
+    {
+      "name": "panel_hood",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_roof",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_door_l",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_door_r",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_fender_fl",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_fender_fr",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_quarter_rl",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_quarter_rr",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_trunk",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_bumper_f",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_bumper_r",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "panel_spoiler",
+      "extras": {
+        "deformable": true
+      }
+    },
+    {
+      "name": "glass_windshield",
+      "extras": {
+        "breakable": true,
+        "shards": 8
+      }
+    },
+    {
+      "name": "glass_rear_window",
+      "extras": {
+        "breakable": true,
+        "shards": 8
+      }
+    },
+    {
+      "name": "glass_side_window_l",
+      "extras": {
+        "breakable": true,
+        "shards": 8
+      }
+    },
+    {
+      "name": "glass_side_window_r",
+      "extras": {
+        "breakable": true,
+        "shards": 8
+      }
+    },
+    {
+      "name": "wheel_fl",
+      "extras": {
+        "suspension_travel_m": 0.28
+      }
+    },
+    {
+      "name": "wheel_fr",
+      "extras": {
+        "suspension_travel_m": 0.28
+      }
+    },
+    {
+      "name": "wheel_rl",
+      "extras": {
+        "suspension_travel_m": 0.28
+      }
+    },
+    {
+      "name": "wheel_rr",
+      "extras": {
+        "suspension_travel_m": 0.28
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "body_paint_pbr",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.85,
+        "roughnessFactor": 0.22
+      }
+    },
+    {
+      "name": "glass_pbr",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.05,
+        "roughnessFactor": 0.05
+      }
+    },
+    {
+      "name": "carbon_interior_pbr",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.15,
+        "roughnessFactor": 0.45
+      }
+    }
+  ],
+  "extras": {
+    "lod0_tris": 14800,
+    "lod1_tris": 7400,
+    "lod2_tris": 3700
+  }
+}

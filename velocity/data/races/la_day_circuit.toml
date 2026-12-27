@@ -1,0 +1,16 @@
+id = "la_day_circuit"
+name = "LA Downtown Overpass Circuit"
+city = "los_angeles"
+mode = "Circuit"
+time_of_day = "Day"
+laps = 2
+driver_count = 5
+barriers_enabled = true
+reward_cash = 25000
+checkpoint_nodes = [1540, 1545, 1825, 1820, 1540]
+
+[[shortcuts]]
+from_node = 1545
+to_node = 1825
+allowed_in_circuit = true
+name = "7th St Back-Alley Cut"

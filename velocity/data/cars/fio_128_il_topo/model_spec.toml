@@ -1,0 +1,18 @@
+# Detailed Rigged Car Model Spec — Fio 128 Il Topo
+id = "fio_128_il_topo"
+name = "Fio 128 Il Topo"
+length_m = 3.85
+width_m = 1.59
+height_m = 1.36
+wheelbase_m = 2.45
+ground_clearance_m = 0.12
+panels = ["hood", "roof", "door_l", "door_r", "fender_fl", "fender_fr", "quarter_rl", "quarter_rr", "trunk", "bumper_f", "bumper_r", "spoiler"]
+glass_panes = ["windshield", "rear_window", "side_window_l", "side_window_r"]
+wheels = ["wheel_fl", "wheel_fr", "wheel_rl", "wheel_rr"]
+roll_cage = true
+engine_layout = "V12"
+turbo_count = 2
+nitro_bottles = 4
+lod0_target_tris = 15400
+lod1_target_tris = 7700
+lod2_target_tris = 3850

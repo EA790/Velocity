@@ -1,0 +1,5 @@
+engine_layout = "V12"
+idle_rpm = 900
+redline_rpm = 8500
+turbo_spool = true
+nitro_bottles = 4
